@@ -1,0 +1,79 @@
+/* =========================================
+ GLOBAL VARIABLES (Easy Color Customization)
+ ========================================= */
+:root {
+ --primary-color: #4f46e5;
+ --primary-hover: #4338ca;
+ --text-dark: #111827;
+}
+body {
+ font-family: 'Inter', sans-serif;
+ color: var(--text-dark);
+ overflow-x: hidden;
+}
+/* Override Bootstrap Primary Color */
+.text-primary {
+ color: var(--primary-color) !important;
+}
+.bg-primary {
+ background-color: var(--primary-color) !important;
+}
+.bg-primary-subtle {
+ background-color: rgba(79, 70, 229, 0.1) !important;
+}
+.btn-primary {
+ background-color: var(--primary-color);
+ border-color: var(--primary-color);
+ transition: all 0.25s ease;
+}
+.btn-primary:hover {
+ background-color: var(--primary-hover);
+ border-color: var(--primary-hover);
+ transform: translateY(-2px);
+}
+/* Hero Section */
+.hero-section {
+ background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%);
+ min-height: 85vh;
+}
+/* Service & Portfolio Cards */
+.icon-box {
+ width: 52px;
+ height: 52px;
+ display: inline-flex;
+ align-items: center;
+ justify-content: center;
+}
+.hover-card {
+ transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.hover-card:hover {
+ transform: translateY(-6px);
+ box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.08) !important;
+}
+/* Accordion Active State */
+.accordion-button:not(.collapsed) {
+ background-color: rgba(79, 70, 229, 0.08);
+ color: var(--primary-color);
+}
+.accordion-button:focus {
+ box-shadow: none;
+ border-color: rgba(79, 70, 229, 0.25);
+}
+/* Portfolio Images — Equal Height Without Distortion */
+.portfolio-img {
+  height: 220px;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* Footer Social Icons */
+.social-link {
+  color: #9ca3af;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.social-link:hover {
+  color: #ffffff;
+  transform: translateY(-2px);
+}
